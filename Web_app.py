@@ -7,41 +7,41 @@ import numpy as np
 app = Flask(__name__)
 
 # Load the TF-IDF vocabulary specific to the category
-with open(r"toxic_vect.pkl", "rb") as f:
+with open(r"models/toxic_vect.pkl", "rb") as f:
     tox = pickle.load(f)
 
-with open(r"severe_toxic_vect.pkl", "rb") as f:
+with open(r"models/severe_toxic_vect.pkl", "rb") as f:
     sev = pickle.load(f)
 
-with open(r"obscene_vect.pkl", "rb") as f:
+with open(r"models/obscene_vect.pkl", "rb") as f:
     obs = pickle.load(f)
 
-with open(r"insult_vect.pkl", "rb") as f:
+with open(r"models/insult_vect.pkl", "rb") as f:
     ins = pickle.load(f)
 
-with open(r"threat_vect.pkl", "rb") as f:
+with open(r"models/threat_vect.pkl", "rb") as f:
     thr = pickle.load(f)
 
-with open(r"identity_hate_vect.pkl", "rb") as f:
+with open(r"models/identity_hate_vect.pkl", "rb") as f:
     ide = pickle.load(f)
 
 # Load the pickled RDF models
-with open(r"toxic_model.pkl", "rb") as f:
+with open(r"models/toxic_model.pkl", "rb") as f:
     tox_model = pickle.load(f)
 
-with open(r"severe_toxic_model.pkl", "rb") as f:
+with open(r"models/severe_toxic_model.pkl", "rb") as f:
     sev_model = pickle.load(f)
 
-with open(r"obscene_model.pkl", "rb") as f:
+with open(r"models/obscene_model.pkl", "rb") as f:
     obs_model  = pickle.load(f)
 
-with open(r"insult_model.pkl", "rb") as f:
+with open(r"models/insult_model.pkl", "rb") as f:
     ins_model  = pickle.load(f)
 
-with open(r"threat_model.pkl", "rb") as f:
+with open(r"models/threat_model.pkl", "rb") as f:
     thr_model  = pickle.load(f)
 
-with open(r"identity_hate_model.pkl", "rb") as f:
+with open(r"models/identity_hate_model.pkl", "rb") as f:
     ide_model  = pickle.load(f)
 
 # Render the HTML file for the home page
